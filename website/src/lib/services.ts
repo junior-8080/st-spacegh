@@ -9,6 +9,9 @@ export type Service = {
   long: string[];
   included: string[];
   imageLabel: string;
+  /** Photo in /public/images; omitted services show the branded placeholder. */
+  image?: string;
+  imagePosition?: string;
   metaDescription: string;
 };
 
@@ -32,7 +35,9 @@ export const services: Service[] = [
       "Cleaning and janitorial services",
       "Landscaping and grounds maintenance",
     ],
-    imageLabel: "Technicians servicing an air-conditioning unit",
+    imageLabel: "ST-SPACE team managing an industrial facility",
+    image: "/images/industrial-facility-team.jpeg",
+    imagePosition: "object-[60%_50%]",
     metaDescription:
       "Preventive maintenance, HVAC servicing, electrical, plumbing, cleaning and grounds maintenance for offices, schools, hospitals and estates in Accra and Kumasi.",
   },
@@ -54,7 +59,9 @@ export const services: Service[] = [
       "Vendor and contractor management",
       "Regular management reporting",
     ],
-    imageLabel: "Modern glass office building",
+    imageLabel: "Cleaning crew maintaining a property courtyard",
+    image: "/images/courtyard-cleaning-crew.jpeg",
+    imagePosition: "object-[50%_30%]",
     metaDescription:
       "Property inspections, tenant and lease coordination, asset registers, lifecycle planning and vendor management for property owners in Ghana.",
   },
@@ -76,7 +83,9 @@ export const services: Service[] = [
       "Move-in / move-out coordination",
       "Contractor coordination and handover",
     ],
-    imageLabel: "Project team reviewing plans on site",
+    imageLabel: "Project team inspecting a construction site",
+    image: "/images/site-inspection-team.jpeg",
+    imagePosition: "object-[55%_50%]",
     metaDescription:
       "Fit-out and renovation support, project planning and supervision, manpower support and move-in/move-out coordination in Accra and Kumasi.",
   },
@@ -98,7 +107,9 @@ export const services: Service[] = [
       "Mosquito and insect control",
       "Disinfection services",
     ],
-    imageLabel: "Fumigation officer in protective equipment",
+    imageLabel: "Fumigation crew in protective equipment",
+    image: "/images/fumigation-crew.jpeg",
+    imagePosition: "object-[50%_30%]",
     metaDescription:
       "Professional fumigation, termite, rodent, mosquito and insect control and disinfection for homes and businesses in Accra and Kumasi.",
   },

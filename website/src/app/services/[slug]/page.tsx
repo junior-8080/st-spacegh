@@ -67,7 +67,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
                 <p key={paragraph.slice(0, 32)}>{paragraph}</p>
               ))}
             </div>
-            <PhotoFrame icon={service.icon} alt={service.imageLabel} className="mt-10 aspect-[16/9] w-full" />
+            <PhotoFrame src={service.image} position={service.imagePosition} icon={service.icon} alt={service.imageLabel} className="mt-10 aspect-[16/9] w-full" />
           </Reveal>
 
           <Reveal delay={120} className="lg:col-span-5">

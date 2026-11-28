@@ -1,4 +1,4 @@
-import { AirVent, ArrowRight, Building2, Leaf, Sparkles, Zap } from "lucide-react";
+import { ArrowRight, Bug, Building2, HardHat, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { PhotoFrame } from "@/components/PhotoFrame";
 import { CircleBadge, Container, Gold, buttonClass } from "@/components/ui";
@@ -45,20 +45,22 @@ export function Hero() {
           </ul>
         </div>
 
-        {/* Angled photo collage. TODO: replace with client photos of staff at work */}
+        {/* Angled photo collage of ST-SPACE teams at work */}
         <div className="relative mx-auto w-full max-w-xl lg:max-w-none">
           <div className="grid grid-cols-6 grid-rows-6 gap-3 sm:gap-4" style={{ aspectRatio: "1 / 1" }}>
             <PhotoFrame
+              src="/images/industrial-facility-team.jpeg"
               icon={Building2}
-              alt="Modern glass office building managed by ST-SPACE"
+              alt="ST-SPACE team on an industrial facility site"
               className="col-span-4 row-span-4"
               sizes="(min-width: 1024px) 33vw, 66vw"
+              position="object-[60%_50%]"
               priority
             />
-            <PhotoFrame icon={AirVent} alt="Technician servicing an air-conditioning unit" shape="hex" className="col-span-2 row-span-2" sizes="20vw" />
-            <PhotoFrame icon={Zap} alt="Electrician carrying out electrical maintenance" className="col-span-2 row-span-2" sizes="20vw" />
-            <PhotoFrame icon={Sparkles} alt="Cleaner cleaning office glass" shape="hex" className="col-span-2 row-span-2" sizes="20vw" />
-            <PhotoFrame icon={Leaf} alt="Groundskeeper maintaining landscaping" className="col-span-4 row-span-2 clip-angle-sm" shape="plain" sizes="(min-width: 1024px) 33vw, 66vw" />
+            <PhotoFrame src="/images/fumigation-crew.jpeg" icon={Bug} alt="Fumigation crew in protective equipment" shape="hex" className="col-span-2 row-span-2" sizes="20vw" position="object-[50%_30%]" />
+            <PhotoFrame src="/images/fumigation-indoor.jpeg" icon={Bug} alt="Fumigation officer wearing a respirator during treatment" className="col-span-2 row-span-2" sizes="20vw" position="object-[80%_40%]" />
+            <PhotoFrame src="/images/site-inspection-team.jpeg" icon={HardHat} alt="ST-SPACE supervisors inspecting a site" shape="hex" className="col-span-2 row-span-2" sizes="20vw" position="object-[55%_50%]" />
+            <PhotoFrame src="/images/courtyard-cleaning-crew.jpeg" icon={Sparkles} alt="Cleaning crew pressure-washing a marble courtyard" className="col-span-4 row-span-2 clip-angle-sm" shape="plain" sizes="(min-width: 1024px) 33vw, 66vw" position="object-[50%_33%]" />
           </div>
           <CircleBadge
             lines={["Your space.", "Our priority."]}

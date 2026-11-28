@@ -175,7 +175,8 @@ Image uploads go through the admin server and are limited to 4 MB each, which st
 ## Client TODOs
 
 - [ ] Official vector logo files (replace `public/images/logo-mark.svg`, `app/icon.svg` and the `Logo` component in both apps)
-- [ ] Real photography for the website (staff at work, HVAC, cleaning, electrical, landscaping, fumigation). Pass `src` to `PhotoFrame` (marked `TODO: replace with client photo`)
+- [x] Client photography added in `website/public/images/` (hero, home/about sections, service pages)
+- [ ] Optional: higher-resolution photos (the site-inspection photo is only 960 px wide) and photos for HVAC / electrical work. To swap a photo, change `src` on `PhotoFrame` or `image` in `website/src/lib/services.ts`
 - [ ] Replace the sample facilities with real ones and upload photos
 - [ ] Exact Google Maps pins for the Accra and Kumasi offices (`website/src/app/contact/page.tsx`)
 - [ ] Social media links (none added yet)

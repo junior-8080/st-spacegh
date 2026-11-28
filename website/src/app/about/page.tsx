@@ -79,7 +79,7 @@ export default function AboutPage() {
             </div>
           </Reveal>
           <Reveal delay={120} className="relative">
-            <PhotoFrame icon={HardHat} alt="ST-SPACE team at work on a client site" className="aspect-[4/3] w-full" />
+            <PhotoFrame src="/images/industrial-facility-team.jpeg" icon={HardHat} alt="ST-SPACE team at work on a client site" className="aspect-[4/3] w-full" />
             <CircleBadge
               lines={["Professional.", "Reliable.", "Efficient."]}
               className="absolute -bottom-8 -left-4 sm:-left-8"
