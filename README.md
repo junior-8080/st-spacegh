@@ -127,7 +127,7 @@ How images work:
 
 ## Features
 
-**Website:** home, about, services (+ 4 detail pages), **facilities** (list with type filter + detail page with photo gallery and price), careers (filters, job detail, apply by email/WhatsApp, closed-job banner), blog (categories, pagination, article with share buttons), contact (validated form with honeypot, Google Maps embeds), sitemap, robots, JSON-LD (`LocalBusiness`, `JobPosting`, `Article`), floating WhatsApp button.
+**Website:** home, about, services (two categories, Soft and Hard Facility Management, each listing its services, plus a filterable list of all services tagged by category; data in `website/src/lib/services.ts`; old service URLs redirect), **facilities** (list with type filter + detail page with photo gallery and price), careers (filters, job detail, apply by email/WhatsApp, closed-job banner), blog (categories, pagination, article with share buttons), contact (validated form with honeypot, Google Maps embeds), sitemap, robots, JSON-LD (`LocalBusiness`, `JobPosting`, `Article`), floating WhatsApp button.
 
 **Admin:** sign-in (bcrypt + JWT cookie, login rate limiting) and an overview with stats. Then:
 - **Blog posts:** markdown editor with toolbar and preview, publish/unpublish.

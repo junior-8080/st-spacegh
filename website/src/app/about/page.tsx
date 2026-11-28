@@ -25,7 +25,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "ST-SPACE is a Ghanaian facilities management company with offices in Accra and Kumasi, delivering maintenance, property management, project support and fumigation services.",
+    "ST-SPACE is a Ghanaian facilities management company with offices in Accra and Kumasi, delivering soft and hard facility management services.",
   alternates: { canonical: "/about" },
 };
 

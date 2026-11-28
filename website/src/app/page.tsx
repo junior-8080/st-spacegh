@@ -9,10 +9,10 @@ import { JobCard } from "@/components/JobCard";
 import { PhotoFrame } from "@/components/PhotoFrame";
 import { PostCard } from "@/components/PostCard";
 import { Reveal } from "@/components/Reveal";
-import { ServiceCard } from "@/components/ServiceCard";
+import { CategoryCard } from "@/components/ServiceCard";
 import { CircleBadge, Container, Ribbon, SectionHeading, buttonClass } from "@/components/ui";
 import { getFacilities, getJobs, getPosts } from "@/lib/api";
-import { services } from "@/lib/services";
+import { categories, services } from "@/lib/services";
 
 export const revalidate = 60;
 
@@ -30,14 +30,19 @@ export default async function HomePage() {
           <SectionHeading
             ribbon="Our services"
             title={<span id="services-heading">Complete solutions for your property</span>}
-            description="One trusted partner for the maintenance, management, project support and hygiene of your facility."
+            description="Two categories of facility management, Soft Facility Management and Hard Facility Management, from one trusted partner."
           />
-          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {services.map((service, index) => (
-              <Reveal key={service.slug} delay={index * 80}>
-                <ServiceCard service={service} index={index} />
+          <div className="mx-auto mt-14 grid max-w-5xl gap-6 md:grid-cols-2">
+            {categories.map((category, index) => (
+              <Reveal key={category.slug} delay={index * 80}>
+                <CategoryCard category={category} index={index} />
               </Reveal>
             ))}
+          </div>
+          <div className="mt-12 text-center">
+            <Link href="/services#all-services" className={buttonClass("outline-dark", "lg")}>
+              View all {services.length} services <ArrowRight className="size-4" aria-hidden />
+            </Link>
           </div>
         </Container>
       </section>

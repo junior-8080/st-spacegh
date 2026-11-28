@@ -17,10 +17,8 @@ export const JOB_STATUSES = ["draft", "open", "closed"] as const;
 export type JobStatus = (typeof JOB_STATUSES)[number];
 
 export const SERVICE_OPTIONS = [
-  "Facility Management",
-  "Asset & Property Management",
-  "Project & Support Services",
-  "Fumigation",
+  "Soft Facility Management",
+  "Hard Facility Management",
   "Other",
 ] as const;
 

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getAllPosts, getFacilities, getJobs } from "@/lib/api";
-import { services } from "@/lib/services";
+import { categories } from "@/lib/services";
 import { siteUrl } from "@/lib/site";
 
 export const revalidate = 3600;
@@ -16,8 +16,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return [
     ...staticPages,
-    ...services.map((service) => ({
-      url: `${siteUrl}/services/${service.slug}`,
+    ...categories.map((category) => ({
+      url: `${siteUrl}/services/${category.slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),

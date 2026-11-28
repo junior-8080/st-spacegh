@@ -4,7 +4,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
-import { services } from "@/lib/services";
+import { categories } from "@/lib/services";
 import { site, siteUrl } from "@/lib/site";
 import "./globals.css";
 
@@ -27,7 +27,8 @@ export const metadata: Metadata = {
   keywords: [
     "facilities management Ghana",
     "facility management Accra",
-    "property management Kumasi",
+    "soft facility management",
+    "hard facility management",
     "HVAC servicing Accra",
     "fumigation Ghana",
     "cleaning services Accra",
@@ -76,7 +77,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Skip to content
         </a>
-        <Header services={services.map(({ slug, title, short }) => ({ slug, title, short }))} />
+        <Header services={categories.map(({ slug, title, short }) => ({ slug, title, short }))} />
         <main id="main">{children}</main>
         <Footer />
         <WhatsAppButton />
