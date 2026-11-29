@@ -3,7 +3,7 @@ import Link from "next/link";
 import { WhatsAppIcon } from "@/components/BrandIcons";
 import { Logo } from "@/components/Logo";
 import { Container } from "@/components/ui";
-import { categories } from "@/lib/services";
+import { services } from "@/lib/services";
 import { links, nav, site } from "@/lib/site";
 
 export function Footer() {
@@ -35,18 +35,13 @@ export function Footer() {
         <div className="lg:col-span-3">
           <h2 className="font-heading text-sm font-bold uppercase tracking-wider text-white">Services</h2>
           <ul className="mt-5 space-y-3 text-sm">
-            {categories.map((category) => (
-              <li key={category.slug}>
-                <Link href={`/services/${category.slug}`} className="transition hover:text-brand-gold">
-                  {category.title}
+            {services.map((service) => (
+              <li key={service.slug}>
+                <Link href={`/services/${service.slug}`} className="transition hover:text-brand-gold">
+                  {service.title}
                 </Link>
               </li>
             ))}
-            <li>
-              <Link href="/services#all-services" className="transition hover:text-brand-gold">
-                All services
-              </Link>
-            </li>
           </ul>
         </div>
 

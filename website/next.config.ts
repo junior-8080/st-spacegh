@@ -6,15 +6,6 @@ const nextConfig: NextConfig = {
     // so any HTTPS host is allowed.
     remotePatterns: [{ protocol: "https", hostname: "**" }],
   },
-  // Old service pages from before the services were grouped into Soft FM and Hard FM.
-  async redirects() {
-    return [
-      { source: "/services/fumigation", destination: "/services/soft-facility-management", permanent: true },
-      { source: "/services/facility-management", destination: "/services", permanent: true },
-      { source: "/services/asset-property-management", destination: "/services", permanent: true },
-      { source: "/services/project-support-services", destination: "/services", permanent: true },
-    ];
-  },
   turbopack: {
     rules: {
       "*.css": {

@@ -127,7 +127,7 @@ How images work:
 
 ## Features
 
-**Website:** home, about, services (two categories, Soft and Hard Facility Management, each listing its services, plus a filterable list of all services tagged by category; data in `website/src/lib/services.ts`; old service URLs redirect), **facilities** (list with type filter + detail page with photo gallery and price), careers (filters, job detail, apply by email/WhatsApp, closed-job banner), blog (categories, pagination, article with share buttons), contact (validated form with honeypot, Google Maps embeds), sitemap, robots, JSON-LD (`LocalBusiness`, `JobPosting`, `Article`), floating WhatsApp button.
+**Website:** home, about, services (+ 4 detail pages), **facilities** (list with type filter + detail page with photo gallery and price), careers (filters, job detail, apply by email/WhatsApp, closed-job banner), blog (categories, pagination, article with share buttons), contact (validated form with honeypot, Google Maps embeds), sitemap, robots, JSON-LD (`LocalBusiness`, `JobPosting`, `Article`), floating WhatsApp button.
 
 **Admin:** sign-in (bcrypt + JWT cookie, login rate limiting) and an overview with stats. Then:
 - **Blog posts:** markdown editor with toolbar and preview, publish/unpublish.
@@ -175,8 +175,7 @@ Image uploads go through the admin server and are limited to 4 MB each, which st
 ## Client TODOs
 
 - [ ] Official vector logo files (replace `public/images/logo-mark.svg`, `app/icon.svg` and the `Logo` component in both apps)
-- [x] Client photography added in `website/public/images/` (hero, home/about sections, service pages)
-- [ ] Optional: higher-resolution photos (the site-inspection photo is only 960 px wide) and photos for HVAC / electrical work. To swap a photo, change `src` on `PhotoFrame` or `image` in `website/src/lib/services.ts`
+- [ ] Real photography for the website (staff at work, HVAC, cleaning, electrical, landscaping, fumigation). Pass `src` to `PhotoFrame` (marked `TODO: replace with client photo`)
 - [ ] Replace the sample facilities with real ones and upload photos
 - [ ] Exact Google Maps pins for the Accra and Kumasi offices (`website/src/app/contact/page.tsx`)
 - [ ] Social media links (none added yet)

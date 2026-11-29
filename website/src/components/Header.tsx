@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import { Logo } from "@/components/Logo";
 import { buttonClass } from "@/components/ui";
 import { cn } from "@/lib/format";
-import { links, nav } from "@/lib/site";
+import { links, nav, quoteLink } from "@/lib/site";
 
 type HeaderProps = { services: Array<{ slug: string; title: string; short: string }> };
 
@@ -149,9 +149,9 @@ export function Header({ services }: HeaderProps) {
             <Phone className="size-4 text-brand-gold" aria-hidden />
             {links.phoneDisplay}
           </a>
-          <Link href="/contact" className={cn(buttonClass("gold"), "max-sm:hidden")}>
+          <a href={quoteLink()} target="_blank" rel="noopener noreferrer" className={cn(buttonClass("gold"), "max-sm:hidden")}>
             Get a Quote
-          </Link>
+          </a>
           <button
             type="button"
             className="rounded p-2 text-white lg:hidden"
@@ -220,9 +220,9 @@ export function Header({ services }: HeaderProps) {
             </ul>
           </nav>
           <div className="space-y-3 border-t border-brand-graphite p-5">
-            <Link href="/contact" className={cn(buttonClass("gold", "lg"), "w-full")}>
+            <a href={quoteLink()} target="_blank" rel="noopener noreferrer" className={cn(buttonClass("gold", "lg"), "w-full")}>
               Get a Quote
-            </Link>
+            </a>
             <a href={links.tel} className={cn(buttonClass("outline", "lg"), "w-full")}>
               <Phone className="size-4" aria-hidden /> Call {links.phoneDisplay}
             </a>

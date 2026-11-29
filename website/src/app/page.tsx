@@ -9,10 +9,10 @@ import { JobCard } from "@/components/JobCard";
 import { PhotoFrame } from "@/components/PhotoFrame";
 import { PostCard } from "@/components/PostCard";
 import { Reveal } from "@/components/Reveal";
-import { CategoryCard } from "@/components/ServiceCard";
+import { ServiceCard } from "@/components/ServiceCard";
 import { CircleBadge, Container, Ribbon, SectionHeading, buttonClass } from "@/components/ui";
 import { getFacilities, getJobs, getPosts } from "@/lib/api";
-import { categories, services } from "@/lib/services";
+import { services } from "@/lib/services";
 
 export const revalidate = 60;
 
@@ -30,19 +30,14 @@ export default async function HomePage() {
           <SectionHeading
             ribbon="Our services"
             title={<span id="services-heading">Complete solutions for your property</span>}
-            description="Two categories of facility management, Soft Facility Management and Hard Facility Management, from one trusted partner."
+            description="One trusted partner for the maintenance, management, project support and hygiene of your facility."
           />
-          <div className="mx-auto mt-14 grid max-w-5xl gap-6 md:grid-cols-2">
-            {categories.map((category, index) => (
-              <Reveal key={category.slug} delay={index * 80}>
-                <CategoryCard category={category} index={index} />
+          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {services.map((service, index) => (
+              <Reveal key={service.slug} delay={index * 80}>
+                <ServiceCard service={service} index={index} />
               </Reveal>
             ))}
-          </div>
-          <div className="mt-12 text-center">
-            <Link href="/services#all-services" className={buttonClass("outline-dark", "lg")}>
-              View all {services.length} services <ArrowRight className="size-4" aria-hidden />
-            </Link>
           </div>
         </Container>
       </section>
@@ -51,10 +46,8 @@ export default async function HomePage() {
         <Container className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
           <Reveal className="relative">
             <PhotoFrame
-              src="/images/site-inspection-team.jpeg"
               icon={HardHat}
-              alt="ST-SPACE supervisors inspecting a facility with the client team"
-              position="object-[60%_50%]"
+              alt="ST-SPACE supervisor inspecting a facility"
               className="aspect-[4/3] w-full"
             />
             <CircleBadge

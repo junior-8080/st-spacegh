@@ -11,20 +11,19 @@ type PhotoFrameProps = {
   sizes?: string;
   priority?: boolean;
   shape?: "angle" | "hex" | "plain";
-  /** Tailwind object-position class to control the crop, e.g. "object-[50%_30%]". */
-  position?: string;
 };
 
 const shapes = { angle: "clip-angle", hex: "clip-hex", plain: "" };
 
 /**
- * Image frame with the flyer's angled edges. Without `src` it renders a branded placeholder.
+ * Image frame with the flyer's angled edges.
+ * TODO: replace with client photo — pass `src` (e.g. "/images/hvac.jpg") once real photography is available.
  */
-export function PhotoFrame({ src, alt, icon: Icon, className, sizes = "(min-width: 1024px) 50vw, 100vw", priority, shape = "angle", position }: PhotoFrameProps) {
+export function PhotoFrame({ src, alt, icon: Icon, className, sizes = "(min-width: 1024px) 50vw, 100vw", priority, shape = "angle" }: PhotoFrameProps) {
   return (
     <div className={cn("relative overflow-hidden bg-brand-charcoal", shapes[shape], className)}>
       {src ? (
-        <Image src={src} alt={alt} fill sizes={sizes} preload={priority} className={cn("object-cover", position)} />
+        <Image src={src} alt={alt} fill sizes={sizes} preload={priority} className="object-cover" />
       ) : (
         <div role="img" aria-label={alt} className="absolute inset-0">
           <div className="absolute inset-0 bg-[radial-gradient(120%_90%_at_20%_10%,#2a2a2a_0%,#141414_45%,#0a0a0a_100%)]" />

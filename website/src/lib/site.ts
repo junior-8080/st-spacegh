@@ -46,3 +46,10 @@ export const nav = [
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ];
+
+/** WhatsApp chat with a prefilled quote request. Every "Get a Quote" button uses this. */
+export function quoteLink(service?: string): string {
+  return whatsappLink(
+    service ? `Hello ST-SPACE, I'd like a quote for ${service}.` : "Hello ST-SPACE, I'd like to request a quote.",
+  );
+}

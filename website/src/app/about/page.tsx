@@ -25,7 +25,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "ST-SPACE is a Ghanaian facilities management company with offices in Accra and Kumasi, delivering soft and hard facility management services.",
+    "ST-SPACE is a Ghanaian facilities management company with offices in Accra and Kumasi, delivering maintenance, property management, project support and fumigation services.",
   alternates: { canonical: "/about" },
 };
 
@@ -79,7 +79,7 @@ export default function AboutPage() {
             </div>
           </Reveal>
           <Reveal delay={120} className="relative">
-            <PhotoFrame src="/images/industrial-facility-team.jpeg" icon={HardHat} alt="ST-SPACE team at work on a client site" className="aspect-[4/3] w-full" />
+            <PhotoFrame icon={HardHat} alt="ST-SPACE team at work on a client site" className="aspect-[4/3] w-full" />
             <CircleBadge
               lines={["Professional.", "Reliable.", "Efficient."]}
               className="absolute -bottom-8 -left-4 sm:-left-8"
