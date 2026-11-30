@@ -35,7 +35,7 @@ export default function ServicesPage() {
           {services.map((service, index) => (
             <article key={service.slug} className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
               <Reveal className={cn(index % 2 === 1 && "lg:order-2")}>
-                <PhotoFrame icon={service.icon} alt={service.imageLabel} className="aspect-[4/3] w-full" />
+                <PhotoFrame src={service.image} position={service.imagePosition} icon={service.icon} alt={service.imageLabel} className="aspect-[4/3] w-full" />
               </Reveal>
               <Reveal delay={120}>
                 <div className="flex items-center gap-4">

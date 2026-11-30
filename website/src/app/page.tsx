@@ -46,8 +46,10 @@ export default async function HomePage() {
         <Container className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
           <Reveal className="relative">
             <PhotoFrame
+              src="/images/site-inspection-team.jpeg"
               icon={HardHat}
-              alt="ST-SPACE supervisor inspecting a facility"
+              alt="ST-SPACE supervisors inspecting a facility with the client team"
+              position="object-[60%_50%]"
               className="aspect-[4/3] w-full"
             />
             <CircleBadge
